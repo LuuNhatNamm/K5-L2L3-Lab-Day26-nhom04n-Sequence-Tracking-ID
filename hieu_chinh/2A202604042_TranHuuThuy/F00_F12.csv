@@ -1,0 +1,16 @@
+﻿frame,stt,label,x_m,y_m,z_m,length_m,width_m,height_m,yaw_deg,occlusion,truncated,uncertain,gid,source
+0,1,Pedestrian,11.834,-5.04,-0.793,0.809,0.691,1.854,0.0,0,không,không,,manual
+0,2,Pedestrian,11.739,-5.882,-0.771,0.708,0.691,1.854,0.0,0,không,không,,manual
+0,3,Pedestrian,11.813,-6.911,-0.762,0.875,0.691,1.854,0.0,0,không,không,,manual
+0,4,Pedestrian,11.893,-7.514,-0.756,0.796,0.67,1.84,0.0,0,không,không,,manual
+0,5,Pedestrian,11.392,-8.241,-0.797,0.774,0.596,1.677,0.0,0,không,không,,manual
+0,6,Car,15.637,6.14,-1.012,3.473,1.589,1.365,0.0,0,không,không,,manual
+0,7,Car,23.704,6.115,-0.947,3.614,1.782,1.637,178.57,0,không,không,,manual
+0,8,Cyclist,29.527,4.186,-0.745,1.102,0.757,1.67,177.32,0,không,không,,manual
+0,9,Van,41.102,3.205,-0.753,4.531,1.973,2.054,171.61,0,không,không,,manual
+12,1,Cyclist,17.345,3.969,-0.977,2.029,0.878,1.703,178.99,0,không,không,,manual
+12,2,Car,23.836,6.036,-0.996,3.756,1.695,1.73,-176.58,0,không,không,,manual
+12,3,Van,30.333,3.477,-0.754,4.461,2.018,2.108,178.86,0,không,không,,manual
+12,4,Pedestrian,32.149,-3.757,-0.872,0.851,0.665,1.811,179.83,0,không,không,,manual
+12,5,Pedestrian,32.422,-4.565,-0.963,0.753,0.587,1.762,179.83,0,không,không,,manual
+12,6,Pedestrian,32.302,-5.255,-0.907,0.753,0.516,1.77,179.83,0,không,không,,manual
