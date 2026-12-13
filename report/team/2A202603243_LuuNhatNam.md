@@ -39,9 +39,9 @@ Em gán `gid` cho các vật ở frame 0 và 1, dùng công cụ hỗ trợ nố
 | Frame | Số cuboid mỗi frame | GID xuất hiện |
 |---|---:|---|
 | 0–3 | 17 | 1–17 |
-| 4 | 16 | 1–7 và 9–17 |
+| 4 | 17 | 1–17, trong đó GID 8 bật Occluded |
 
-Track số 8 kết thúc ở frame 3 trong đoạn của em. Tại frame 4, 16 vật còn lại giữ nguyên mã để Đức tiếp tục theo dõi. Trong 84 cuboid thuộc đoạn 0–4, không có khối thiếu `gid` hoặc hai khối trùng `gid` trong cùng một frame.
+Bản gốc của em có 84 cuboid và đặt Track 8 ở trạng thái Outside từ frame 4. Sau khi đối chiếu với Đức, nhóm thống nhất giữ người đi bộ này ở frame 4 với `gid` 8 và bật Occluded. Bản làm việc có 85 lượt cuboid trong 5 frame, không có khối thiếu `gid` hoặc hai khối trùng `gid` trong cùng một frame.
 
 ## 4. Bằng chứng
 

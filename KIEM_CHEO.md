@@ -44,3 +44,12 @@ Bảng ghi kết quả đối chiếu bằng công cụ và các thay đổi đ�
 | 1 | Đối chiếu bằng script → Quang | 15 | Car (23.745, 6.331) | Kích thước (m) 4.359 × 1.747 × 1.589 | Đã sửa thành 3.493 × 1.738 × 1.636 |
 | 1 | Đối chiếu bằng script → Thủy | 15 | Car (31.488, 6.742) | Bổ sung từ bản 4 | Đã sửa thành 3.738 × 1.315 × 1.499 |
 | 1 | Đối chiếu bằng script → Thủy | 15 | Van (37.507, 0.37) | Bổ sung từ bản 4 | Đã sửa thành 3.881 × 2.348 × 2.413 |
+
+## Phase 2 · Đối chiếu GID 8 ở frame 4 và 9
+
+| Frame | Bản đối chiếu | Bất đồng ban đầu | Kết quả sau khi chốt |
+|---:|---|---|---|
+| 4 | Nam và Đức | Bản gốc của Nam đặt Outside từ frame 4. Đức giữ người đi bộ tại (20,385 m, −8,848 m) và bật Occluded. | Lấy bản Nam vừa sửa làm chuẩn. Đồng bộ GID 8 tại (20,46 m, −9,22 m) và bật Occluded trong cả hai bản làm việc. Giữ nguyên 16 khối khác của Nam. Frame 4 có 17 khối. |
+| 9 | Đức và Thủy | Đức giữ người đi bộ tại (22,119 m, −9,092 m) và bật Occluded. Track 8 của Thủy bắt đầu ở frame 10. | Thêm mốc frame 9 theo Đức vào đầu Track 8 của Thủy và bật Occluded. Frame 9 có 14 khối. |
+
+Ghép thử ba bản làm việc của Nam, Đức và Thủy bằng `tools/ghep.py` trong phạm vi frame 0–15 cho kết quả từ 2 xuống 0 bất đồng ở hai frame gối. GID 8 nằm trên một Track xuyên suốt đoạn này. Xem [quyết định 11 và 12](QUYET_DINH.md). Frame 15 vẫn cần đối chiếu với bản P2 của Quang.

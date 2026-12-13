@@ -12,3 +12,7 @@
 | 8 | 9–15, xe đi ngược chiều | Giữ lớp nào trong cả đoạn? | Thống nhất Car ở hai frame nối và chuyển cùng xe từ Van sang Car tại frame 10–14. | Nam |
 | 9 | 9 và 15, Car đỗ và Van | Có giữ bốn khối chỉ một bên gán? | Giữ cả bốn. Bổ sung vào bản 3 theo Đức ở frame 9 và Quang ở frame 15. | Nam |
 | 10 | 9, Cyclist | Hướng nào phù hợp với chuyển động? | Theo bản 2 của Đức. Xe đi về phía camera, tọa độ X giảm từ frame 8 đến 10. | Nam |
+| 11 | P2, frame 4, Pedestrian `gid 8` | Bản gốc của Nam đặt Outside, Đức giữ khối bị che. | Lấy bản Nam vừa sửa làm chuẩn cho cả 17 khối. Giữ nguyên 16 khối khác và dùng tâm (20,46 m, −9,22 m) của Nam cho `gid 8`, bật Occluded và tắt Outside. | Nam |
+| 12 | P2, frame 9, Pedestrian `gid 8` | Đức giữ khối bị che, bản Thủy bắt đầu từ frame 10. | Thủy và Đức thống nhất nối Track về frame 9 theo bản Đức, giữ `gid 8`, bật Occluded và tắt Outside ở frame này. | Nam |
+
+Hai quyết định trên chỉ áp dụng cho Track 8 ở Phase 2. Khối chốt theo Nam ở frame 4 và khối chốt theo Đức ở frame 9 đều chứa 3 điểm LiDAR. Dựa trên quỹ đạo ở các frame liền kề, nhóm thống nhất coi đây là hai lần người đi bộ bị che tạm thời. Nhóm giữ cùng một ID và giữ nguyên dữ liệu Phase 1.
