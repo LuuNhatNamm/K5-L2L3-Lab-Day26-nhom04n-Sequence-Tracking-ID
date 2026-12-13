@@ -52,4 +52,27 @@ Bảng ghi kết quả đối chiếu bằng công cụ và các thay đổi đ�
 | 4 | Nam và Đức | Bản gốc của Nam đặt Outside từ frame 4. Đức giữ người đi bộ tại (20,385 m, −8,848 m) và bật Occluded. | Lấy bản Nam vừa sửa làm chuẩn. Đồng bộ GID 8 tại (20,46 m, −9,22 m) và bật Occluded trong cả hai bản làm việc. Giữ nguyên 16 khối khác của Nam. Frame 4 có 17 khối. |
 | 9 | Đức và Thủy | Đức giữ người đi bộ tại (22,119 m, −9,092 m) và bật Occluded. Track 8 của Thủy bắt đầu ở frame 10. | Thêm mốc frame 9 theo Đức vào đầu Track 8 của Thủy và bật Occluded. Frame 9 có 14 khối. |
 
-Ghép thử ba bản làm việc của Nam, Đức và Thủy bằng `tools/ghep.py` trong phạm vi frame 0–15 cho kết quả từ 2 xuống 0 bất đồng ở hai frame gối. GID 8 nằm trên một Track xuyên suốt đoạn này. Xem [quyết định 11 và 12](QUYET_DINH.md). Frame 15 vẫn cần đối chiếu với bản P2 của Quang.
+Ghép thử ba bản làm việc của Nam, Đức và Thủy bằng `tools/ghep.py` trong phạm vi frame 0–15 cho kết quả từ 2 xuống 0 bất đồng ở hai frame gối. GID 8 nằm trên một Track xuyên suốt đoạn này. Xem [quyết định 11 và 12](QUYET_DINH.md).
+
+## Phase 2 · Đối chiếu Thủy và Quang ở frame 15
+
+| Đối tượng | Trước đối chiếu | Kết quả theo [quyết định 13–14](QUYET_DINH.md) |
+|---|---|---|
+| Car, GID 15 | Chỉ bản Thủy có xe tại (31,49 m, 6,74 m). | Bổ sung khối của Thủy vào Track 15 của Quang, đặt Outside ở frame 16. |
+| Van, GID 16 | Chiều dài theo Thủy là 3,88 m, theo Quang là 5,30 m. | Đồng bộ tâm, hướng và kích thước theo Thủy ở frame 15. |
+
+Hai bản làm việc đều có 10 khối tại frame 15. Ghép cả bốn đoạn bằng `tools/ghep.py` cho 4 bất đồng trên bản gốc và 0 trên bản đã sửa. [Bản ghép P2](nop_bai/p2/nhom.json) có 19 Track và 287 lượt cuboid trên 25 frame.
+
+## Phase 2 · Rà bản ghép từ frame 0 đến 24
+
+Bản ghép đã được mở trong CVAT ở chế độ **Color by → Instance** và xem lần lượt 25 frame. Bảng dưới phân biệt kết quả đối chiếu mã với các điểm còn rủi ro về chất lượng Track.
+
+| Frame | Đối tượng | Quan sát | Kết quả |
+|---|---|---|---|
+| 4, 9, 15 | Các vật tại điểm nối | Sau khi ghép, số khối hiện lần lượt là 17, 14 và 10. | Không còn bất đồng theo công cụ ghép. [Bảng bàn giao frame 15](ban_giao/p2/Thuy_Quang_F15.csv) khớp 10 mã và lớp của bản nhóm. |
+| 19–24 và 21–24 | Hai Car ở bên trái | Bản gốc Quang dùng mã 33 và 34 sau dãy 1–17. | Đổi thành 18 và 19 theo thứ tự xuất hiện. Đã đối chiếu 19 dòng của [sổ ID](SO_ID.csv) với từng Track. |
+| 13–15 | Car 15 | Tâm XY từ (15,75 m, 6,00 m) sang (31,49 m, 6,74 m), cách nhau khoảng 15,76 m. Xe đổi hướng gần 180° sau một frame Outside. Vị trí mới gần vị trí của xe 13 ở frame 9 và xe 19 ở frame 21. | Giữ GID 15 ở frame 15 theo quyết định 15. Vẫn có nguy cơ nhầm hai xe đỗ. |
+| 10–14 và 18–24 | Van 16 | Xe thùng trắng còn thấy trên ảnh khi Track đặt Outside ở frame 10–14. Từ frame 18, tâm khối cách gốc tọa độ LiDAR hơn 40 m. | Giữ nhãn đã bàn giao. Khoảng trống và giới hạn vùng gán cần được lưu ý khi đánh giá. |
+| 15–16 và 21–24 | Kích thước xe | Chiều dài Van 16 thay đổi từ 3,88 m lên 5,30 m. Chiều dài Car 19 chênh khoảng 1,41 m trong đoạn cuối. | Giữ hình học theo bản đã chốt. Kích thước các Track này chưa ổn định theo mục 4 của guideline. |
+
+**Đối soát dữ liệu.** Tính mỗi mã một lần ở mỗi frame có khối hiện, bỏ qua các mốc Outside. Kết quả gồm 172 lượt Pedestrian, 81 lượt Car, 20 lượt Van và 14 lượt Cyclist. Cả 287 lượt đều có mã, không trùng mã trong cùng frame và không có Track đổi lớp.

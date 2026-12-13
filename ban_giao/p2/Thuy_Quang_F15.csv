@@ -1,0 +1,11 @@
+﻿frame,gid,lop,x_m,y_m,z_m,occluded,kieu
+15,4,Pedestrian,30.76,-3.444,-0.1,False,Track
+15,5,Pedestrian,31.113,-4.236,-0.112,False,Track
+15,6,Pedestrian,24.507,8.298,-0.041,False,Track
+15,7,Pedestrian,24.418,8.814,0.048,False,Track
+15,8,Pedestrian,23.343,-8.773,-0.035,False,Track
+15,9,Pedestrian,31.124,-4.934,-0.084,False,Track
+15,12,Car,23.461,6.341,-0.188,False,Track
+15,14,Car,27.229,3.705,0.014,False,Track
+15,15,Car,31.488,6.742,-0.445,False,Shape
+15,16,Van,37.507,0.37,0.356,False,Shape

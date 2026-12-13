@@ -16,3 +16,12 @@
 | 12 | P2, frame 9, Pedestrian `gid 8` | Đức giữ khối bị che, bản Thủy bắt đầu từ frame 10. | Thủy và Đức thống nhất nối Track về frame 9 theo bản Đức, giữ `gid 8`, bật Occluded và tắt Outside ở frame này. | Nam |
 
 Hai quyết định trên chỉ áp dụng cho Track 8 ở Phase 2. Khối chốt theo Nam ở frame 4 và khối chốt theo Đức ở frame 9 đều chứa 3 điểm LiDAR. Dựa trên quỹ đạo ở các frame liền kề, nhóm thống nhất coi đây là hai lần người đi bộ bị che tạm thời. Nhóm giữ cùng một ID và giữ nguyên dữ liệu Phase 1.
+
+## Phase 2 · Bàn giao frame 15 và đánh số hai xe cuối chuỗi
+
+| # | Frame, vật | Câu hỏi | Đã chốt | Người ghi |
+|---|---|---|---|---|
+| 13 | 15, Car `gid 15` | Chỉ Thủy có khối ở frame gối. Có giữ xe? | Giữ Car theo Thủy tại (31,49 m, 6,74 m). Nối vào Track 15 của Quang tại frame 15 và đặt Outside ở frame 16. | Nam |
+| 14 | 15, Van `gid 16` | Chọn chiều dài 3,88 m hay 5,30 m? | Dùng khối của Thủy tại (37,51 m, 0,37 m), kích thước 3,881 × 2,348 × 2,413 m và hướng theo Thủy. Giữ các mốc từ frame 16 của Quang. | Nam |
+| 15 | 15, Car `gid 15` | Có nối vào GID 13 khi tâm và hướng thay đổi so với frame 13? | Nam chốt giữ GID 15 theo [bảng bàn giao của Thủy](ban_giao/p2/Thuy_Quang_F15.csv). Giữ riêng GID 13 và xe xuất hiện ở frame 21. Ghi nhận nguy cơ nhầm xe trong biên bản kiểm chéo. | Nam |
+| 16 | 19–24, hai Car trong đoạn của Quang | Làm thế nào để đánh số liên tiếp sau GID 17? | Đổi 33 thành 18 từ frame 19 và 34 thành 19 từ frame 21. Chỉ đổi mã trên bản làm việc, giữ nguyên hình học và tệp gốc. | Nam |
